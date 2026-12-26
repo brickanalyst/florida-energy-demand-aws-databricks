@@ -10,7 +10,7 @@ WEATHER_FILE = RAW_DATA_DIR / "florida_weather_annual.xlsx"
 
 # AWS settings (keep S3 and Lambda in the same region)
 AWS_REGION = "us-east-2"
-S3_BUCKET = "florida-energy-pipeline-yourname"  # update after creating bucket
+S3_BUCKET = "florida-energy-pipeline-bb"
 S3_RAW_PREFIX = "raw/"
 S3_CLEAN_PREFIX = "clean/"
 S3_QUARANTINE_PREFIX = "quarantine/"
