@@ -21,3 +21,10 @@ AWS Lambda (aws_lambda/lambda_function.py)
 Databricks (Unity Catalog + Delta Lake)
   - Modular ETL: src/extract.py -> src/transform.py -> src/load.py
   - Forecast:    src/train_forecast.py (Ridge regression, chronological 2020-2024 holdout)
+
+## Pipeline Results (Databricks + Unity Catalog)
+- **Gold Features Table:** `workspace.florida_energy.gold_florida_features` (28 rows × 14 columns, 1997–2024)
+- **Forecast Table:** `workspace.florida_energy.gold_florida_forecast` (2025–2030)
+  - 2025 Forecast: `4,524,561` billion BTU
+  - 2030 Forecast: `4,837,519` billion BTU
+- **Holdout Evaluation (2020–2024):** MAPE `10.18%`, R² `-7.687` (reflecting the 2020 pandemic demand shock and sharp rebound relative to the 1997–2019 training window).
